@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Aarika ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:linear-gradient(135deg,#ffdde1,#ee9ca7);
+overflow-x:hidden;
+color:white;
+text-align:center;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+h1{
+font-size:4rem;
+font-family:'Dancing Script',cursive;
+animation:float 3s ease-in-out infinite;
+}
+
+.subtitle{
+font-size:1.2rem;
+max-width:700px;
+margin-top:20px;
+}
+
+.btn{
+margin-top:30px;
+padding:15px 30px;
+border:none;
+border-radius:30px;
+background:white;
+color:#ff4d6d;
+font-size:1rem;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+.section{
+padding:80px 20px;
+}
+
+.card{
+background:rgba(255,255,255,0.15);
+backdrop-filter:blur(10px);
+border-radius:20px;
+padding:30px;
+max-width:800px;
+margin:auto;
+}
+
+.letter{
+line-height:2;
+font-size:1.1rem;
+}
+
+.hidden{
+display:none;
+}
+
+#surpriseMessage{
+font-size:1.4rem;
+margin-top:20px;
+animation:fadeIn 1s ease;
+}
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+color:white;
+font-size:20px;
+animation:rise 8s linear infinite;
+}
+
+@keyframes rise{
+0%{
+transform:translateY(100vh);
+opacity:0;
+}
+10%{
+opacity:1;
+}
+100%{
+transform:translateY(-100px);
+opacity:0;
+}
+}
+
+@keyframes float{
+50%{
+transform:translateY(-15px);
+}
+}
+
+@keyframes fadeIn{
+from{opacity:0;}
+to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<section class="hero">
+<h1>Happy 17th Birthday Aarika ❤️</h1>
+
+<p class="subtitle">
+Today is all about celebrating the most beautiful part of my life — you.
+</p>
+
+<button class="btn" onclick="document.getElementById('letter').scrollIntoView({behavior:'smooth'})">
+Open Your Birthday Surprise 🎁
+</button>
+</section>
+
+<section class="section" id="letter">
+<div class="card">
+
+<h2 style="margin-bottom:20px;">A Letter From Tanay 💌</h2>
+
+<p class="letter">
+Happy Birthday, Aarika ❤️<br><br>
+
+It's honestly crazy that we've only been together for almost three months,
+because somehow it feels like you've been a part of my life for much longer.
+
+Thank you for every smile, every conversation, every random moment,
+and every memory we've created together.
+
+You make ordinary days feel special without even trying.
+You make me laugh when I don't expect it.
+You make me look forward to tomorrow.
+
+I know we're still at the beginning of our story,
+but these months have already become some of my favourite memories.
+
+I hope this year brings you everything you've wished for:
+happiness, success, unforgettable adventures,
+and moments that make you smile so hard your cheeks hurt.
+
+Most importantly, I hope today reminds you how loved,
+appreciated, and special you truly are.
+
+Happy 17th Birthday, my favourite person.
+
+❤️ Forever cheering for you,
+<br><br>
+<b>Tanay</b>
+</p>
+
+<button class="btn" onclick="showSurprise()">
+One More Surprise ✨
+</button>
+
+<div id="surpriseMessage" class="hidden">
+You are my favourite notification, favourite distraction,
+and favourite person. ❤️
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<div class="card">
+<h2>30 Reasons I Like You ❤️</h2>
+
+<p style="margin-top:20px;line-height:2;">
+1. Your smile<br>
+2. Your laugh<br>
+3. Your kindness<br>
+4. Your honesty<br>
+5. Your eyes<br>
+6. Your sense of humour<br>
+7. Your voice<br>
+8. The way you care<br>
+9. Your confidence<br>
+10. Your excitement<br>
+11. Your random stories<br>
+12. Your energy<br>
+13. Your intelligence<br>
+14. Your patience<br>
+15. Your curiosity<br>
+16. Your support<br>
+17. Your personality<br>
+18. Your positivity<br>
+19. Your uniqueness<br>
+20. The way you make me smile<br>
+21. The way you listen<br>
+22. The way you remember little things<br>
+23. Your ambition<br>
+24. Your cute reactions<br>
+25. Your chaotic moments<br>
+26. Your sweetness<br>
+27. The memories we've made<br>
+28. The memories we'll make<br>
+29. Being with you<br>
+30. Simply being Aarika ❤️
+</p>
+</div>
+</section>
+
+<script>
+function showSurprise(){
+document.getElementById("surpriseMessage").classList.remove("hidden");
+}
+
+function createHeart(){
+const heart=document.createElement("div");
+heart.classList.add("heart");
+heart.innerHTML="❤";
+heart.style.left=Math.random()*100+"vw";
+heart.style.fontSize=(Math.random()*20+15)+"px";
+heart.style.animationDuration=(Math.random()*4+4)+"s";
+
+document.querySelector(".hearts").appendChild(heart);
+
+setTimeout(()=>{
+heart.remove();
+},8000);
+}
+
+setInterval(createHeart,300);
+</script>
+
+</body>
+</html>
